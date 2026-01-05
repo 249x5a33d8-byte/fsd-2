@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SportX Kits & Prints</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+ 
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+    }
+
+    /* NAVBAR */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #212529;
+      color: #fff;
+      z-index: 1000;
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .menu-btn {
+      display: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+    .hero {
+      min-height: 100vh;
+      background: #212529;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+
+    .hero p {
+      margin: 15px 0;
+      font-size: 1.2rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #0d6efd;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      margin-top: 10px;
+    }
+    .features {
+      padding: 80px 20px;
+    }
+
+    .cards {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      width: 280px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-body {
+      padding: 15px;
+    }
+
+    .card h5 {
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      background: #212529;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        background: #212529;
+        width: 100%;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        padding: 15px 0;
+      }
+
+      .nav-links.show {
+        display: flex;
+      }
+
+      .menu-btn {
+        display: block;
+      }
+
+      .hero h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="nav-container">
+    <div class="brand">SportX</div>
+    <div class="menu-btn" onclick="toggleMenu()">☰</div>
+    <ul class="nav-links" id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <h1>Sports Kits & Custom T-Shirt Printing</h1>
+    <p>Cricket • Football • Jersey Printing • Team Kits</p>
+    <a href="contact.html" class="btn" >Order Now</a>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+  <div class="cards">
+
+    <div class="card">
+      <img src="Gemini_Generated_Image_wvu1gxwvu1gxwvu1.png" alt="kits">
+      <div class="card-body">
+        <h5>Sports Kits</h5>
+        <p>Cricket, Football, Badminton & Gym kits available. Transport provided.</p>
+        <a href="#" class="btn" id="clickBtn">View</a>
+        <p>Clicks: <span id="count">0</span></p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="jersey2.jpg" alt="jersey">
+      <div class="card-body">
+        <h5>Customized T-Shirt</h5>
+        <p>Name, number & logo printing with premium quality.</p>
+        <a href="#" class="btn">View</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="Gemini_Generated_Image_ij331uij331uij33.png" alt="bulk">
+      <div class="card-body">
+        <h5>Team Orders</h5>
+        <p>Bulk orders available for teams and tournaments.</p>
+        <a href="#" class="btn">View</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 SportX Kits & Prints</p>
+</footer>
+
+<script>
+  function toggleMenu() {
+    document.getElementById("menu").classList.toggle("show");
+  }
+</script>
+ <script src="arrows.js"></script>
+
+</body>
+</html>
